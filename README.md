@@ -49,10 +49,10 @@ em_full_project/
 ├── Dockerfile # Docker-образ для запуска тестов
 ├── requirements.txt # Зависимости
 ├── pytest.ini # Конфигурация Pytest
-└── README.md # Этот файл
+└── README.md # 
 
-yaml
-Копировать код
+
+
 
 ---
 
@@ -65,28 +65,22 @@ pip install -r requirements.txt
 playwright install
 2. Запуск тестов
 bash
-Копировать код
 pytest -v
 3. C Allure-отчётом
 bash
-Копировать код
 pytest --alluredir=allure-results
 allure serve allure-results
 🐳 Запуск в Docker
 1. Собрать образ
 bash
-Копировать код
 docker build -t em_ui_tests .
 2. Запуск
 bash
-Копировать код
 docker run --rm em_ui_tests
 ⚙ GitHub Actions (CI)
 Автозапуск тестов при каждом пуше.
 Файл .github/workflows/tests.yml:
 
-yaml
-Копировать код
 name: UI Tests
 
 on:
@@ -118,7 +112,7 @@ jobs:
 
 ✔ корректно оформлен
 ✔ в формате .docx
-✔ подходит для HR и заказчиков
+
 
 🧠 Особенности и плюсы решения
 Реализован PageObject
